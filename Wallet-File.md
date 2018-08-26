@@ -1,6 +1,6 @@
 ### Introduction
 
-Historically bitcoin2network uses various formats for storing keys. Current version is V2, it is used by old GUI wallet and old Payment Gate daemon.
+Historically bitcoin2network uses various formats for storing keys. The current version is V2, it is used by old GUI wallet and old Payment Gate daemon.
 The new bitcoin2network also uses V2 file format with some twists (see below).
 
 ### File structure
@@ -15,7 +15,7 @@ Creation timestamp is also stored in wallet file, this allows skipping scanning 
 
 ### Deterministic vs non-deterministic
 
-V2 wallet file uses non-deterministic key generation, each key is random. So you should back up wallet file after adding addresses to it, otherwise you risk losing keys for new addresses. This will change in V3.
+V2 wallet file uses non-deterministic key generation, each key is random. So you should back up wallet file after adding addresses to it, otherwise, you risk losing keys for new addresses. This will change in V3.
 
 ### View-only wallet
 
