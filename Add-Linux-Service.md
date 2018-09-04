@@ -5,7 +5,7 @@ On this page, you will find instructions to run bitcoin2networkd with JSON PRC a
 1. Download latest Linux version of bitcoin2network:
 
 ```
-wget https://github.com/b2n-project/bitcoin2network/releases/download/v2.1.0/B2N_CLI_Linux_v2.1.0.zip
+wget http://explorer.bitcoin2.network/download/B2N_CLI_Linux_v2.1.0.zip
 ```
 
 2. Unpack it to directory _/opt/b2n/_:
@@ -14,12 +14,27 @@ wget https://github.com/b2n-project/bitcoin2network/releases/download/v2.1.0/B2N
 sudo mkdir /opt/b2n/
 sudo mkdir /opt/b2n/.bitcoin2network
 sudo unzip B2N_CLI_Linux_v2.1.0.zip -d /opt/b2n/
-cd /opt/b2n/B2N_CLI_Linux_v2.1.0 && mv * /opt/b2n/
-cd ../ && rm -R B2N_CLI_Linux_v2.1.0 && cd
+chmod +x /opt/b2n/
 sudo rm B2N_CLI_Linux_v2.1.0.zip
 ```
 
-3. To start service we will use user _b2n_, so lets create it and manage permissions:
+3. You should pre-download blockchain bootstrap to speed-up process:
+
+```
+cd /opt/b2n/.bitcoin2network
+wget http://explorer.bitcoin2.network/download/b2n-blockchain.zip
+sudo unzip b2n-blockchain.zip -d /opt/b2n/.bitcoin2network
+sudo rm b2n-blockchain.zip
+```
+Start b2n daemon and wait for SYNCHRONIZED OK.
+
+```
+cd ./opt/b2n/bitcoin2networkd
+```
+After that, stop it via entering `exit` inside daemon session.
+
+
+4. To start service we will use user _b2n_, so lets create it and manage permissions:
 
 ```
 sudo useradd b2n
@@ -29,7 +44,7 @@ sudo chgrp -R b2n /opt/b2n/ /opt/b2n/.bitcoin2network
 sudo chmod -R 770 /opt/b2n/ /opt/b2n/.bitcoin2network
 ```
 
-4. Create a log file and add permission to write it:
+5. Create a log file and add permission to write it:
 
 ```
 sudo touch /var/log/bitcoin2networkd
@@ -37,7 +52,7 @@ sudo chgrp -R b2n /var/log/bitcoin2networkd
 sudo chmod -R 770 /var/log/bitcoin2networkd
 ```
 
-5. Lets check if everything is ok. Try to run daemon with _b2n_ user permission:
+6. Lets check if everything is ok. Try to run daemon with _b2n_ user permission:
 
 ```
 sudo -u b2n /opt/b2n/bitcoin2networkd --data-dir=/opt/b2n/.bitcoin2network --log-file=/var/log/bitcoin2networkd --enable-cors=* --enable_blockexplorer --rpc-bind-ip=0.0.0.0 --rpc-bind-port=19635 --fee-address=btc2fh8Xw8MCxxbHbUUaMF1j2QCrmGi9XD25XXHmLUkAZpADy5YUvyjexKouni5hstYHJxA9XhgSiGwgKjJdbfuz4pYVZF4CPay
@@ -49,17 +64,6 @@ sudo -u b2n /opt/b2n/bitcoin2networkd --enable-cors=*  --enable_blockexplorer -
 ```
 Do not forget to change address to your wallet!
 Stop it via entering `exit` inside daemon session.
-
-6. You should pre-download blockchain bootstrap to speed-up process:
-
-```
-cd ./opt/b2n/.bitcoin2network
-wget http://explorer.bitcoin2.network/download/b2n-blockchain.zip
-sudo unzip b2n-blockchain.zip -d ./opt/b2n/.bitcoin2network
-sudo rm b2n-blockchain.zip
-```
-Start b2n daemon again and wait for SYNCHRONIZED OK.
-After that, stop it via entering `exit` inside daemon session.
 
 7. To autostart _bitcoin2networkd_ daemon, we need to create a service file in _/etc/systemd/system_:
 
