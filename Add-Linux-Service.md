@@ -58,9 +58,9 @@ sudo chmod -R 770 /var/log/bitcoin2networkd
 sudo -u b2n /opt/b2n/bitcoin2networkd --data-dir=/opt/b2n/.bitcoin2network --log-file=/var/log/bitcoin2networkd --enable-cors=* --enable_blockexplorer --rpc-bind-ip=0.0.0.0 --rpc-bind-port=19635 --fee-address=btc2fh8Xw8MCxxbHbUUaMF1j2QCrmGi9XD25XXHmLUkAZpADy5YUvyjexKouni5hstYHJxA9XhgSiGwgKjJdbfuz4pYVZF4CPay
 ```
 
-If you facing errors, you could run b2n node with debug:
+If you encounter errors, you could run b2n node with debug:
 ```
-sudo -u b2n /opt/b2n/bitcoin2networkd --enable-cors=*  --enable_blockexplorer --rpc-bind-ip=0.0.0.0 --rpc-bind-port=19635 --log-level=4 --fee-address=btc2fh8Xw8MCxxbHbUUaMF1j2QCrmGi9XD25XXHmLUkAZpADy5YUvyjexKouni5hstYHJxA9XhgSiGwgKjJdbfuz4pYVZF4CPay
+sudo -u b2n /opt/b2n/bitcoin2networkd --data-dir=/opt/b2n/.bitcoin2network --enable-cors=*  --enable_blockexplorer --rpc-bind-ip=0.0.0.0 --rpc-bind-port=19635 --log-level=4 --fee-address=btc2fh8Xw8MCxxbHbUUaMF1j2QCrmGi9XD25XXHmLUkAZpADy5YUvyjexKouni5hstYHJxA9XhgSiGwgKjJdbfuz4pYVZF4CPay
 ```
 Do not forget to change address to your wallet!
 Stop it via entering `exit` inside daemon session.
