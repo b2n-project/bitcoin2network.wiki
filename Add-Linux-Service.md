@@ -12,7 +12,10 @@ wget https://github.com/b2n-project/bitcoin2network/releases/download/v2.1.0/B2N
 
 ```
 sudo mkdir /opt/b2n/
+sudo mkdir /opt/b2n/.bitcoin2network
 sudo unzip B2N_CLI_Linux_v2.1.0.zip -d /opt/b2n/
+cd /opt/b2n/B2N_CLI_Linux_v2.1.0 && mv * /opt/b2n/
+cd ../ && rm -R B2N_CLI_Linux_v2.1.0 && cd
 sudo rm B2N_CLI_Linux_v2.1.0.zip
 ```
 
@@ -22,8 +25,8 @@ sudo rm B2N_CLI_Linux_v2.1.0.zip
 sudo useradd b2n
 sudo groupadd b2n
 sudo usermod -a -G b2n b2n
-sudo chgrp -R b2n /opt/b2n/
-sudo chmod -R 770 /opt/b2n/
+sudo chgrp -R b2n /opt/b2n/ /opt/b2n/.bitcoin2network
+sudo chmod -R 770 /opt/b2n/ /opt/b2n/.bitcoin2network
 ```
 
 4. Create a log file and add permission to write it:
