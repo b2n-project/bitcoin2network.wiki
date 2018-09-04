@@ -29,7 +29,7 @@ sudo rm b2n-blockchain.zip
 Start b2n daemon and wait for SYNCHRONIZED OK.
 
 ```
-cd ./opt/b2n/bitcoin2networkd
+cd /opt/b2n/ && ./bitcoin2networkd --data-dir=/opt/b2n/.bitcoin2network
 ```
 After that, stop it via entering `exit` inside daemon session.
 
