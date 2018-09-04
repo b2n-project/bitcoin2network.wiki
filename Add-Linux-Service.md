@@ -1,8 +1,8 @@
-# Create linux service to start bitcoin2networkd
+# Create Linux service to start bitcoin2networkd
 
-On this page you will find description how to run bitcoin2networkd with JSON PRC as linux service. I use Ubuntu server 16.03 x64, but this description you can be applied to any of the linux versions with small changes.
+On this page, you will find instructions to run bitcoin2networkd with JSON PRC as Linux service. We use Ubuntu server 16.04 x64, but these instructions can be applied to any of the Linux versions with small changes.
 
-1. Download latest linux version of bitcoin2network:
+1. Download latest Linux version of bitcoin2network:
 
 ```
 wget https://github.com/b2n-project/bitcoin2network/releases/download/v2.1.0/B2N_CLI_Linux_v2.1.0.zip
@@ -26,7 +26,7 @@ sudo chgrp -R b2n /opt/b2n/
 sudo chmod -R 770 /opt/b2n/
 ```
 
-4. Create log file and add permision to write it:
+4. Create a log file and add permission to write it:
 
 ```
 sudo touch /var/log/bitcoin2networkd
@@ -58,7 +58,7 @@ sudo rm b2n-blockchain.zip
 Start b2n daemon again and wait for SYNCHRONIZED OK.
 After that, stop it via entering `exit` inside daemon session.
 
-7. To autostart _bitcoin2networkd_ daemon, we need to create service file in _/etc/systemd/system_:
+7. To autostart _bitcoin2networkd_ daemon, we need to create a service file in _/etc/systemd/system_:
 
 ```
 nano /etc/systemd/system/bitcoin2networkd.service
@@ -79,7 +79,7 @@ SuccessExitStatus=143
 WantedBy=multi-user.target
 ```
 
-**Do not forget to change address to your wallet!**
+**Do not forget to replace the address to your own b2n wallet address!**
 
 8. Run service:
 
@@ -106,7 +106,7 @@ systemctl status bitcoin2networkd.service
 lines 1-7/7 (END)
 ```
 
-And check your b2n masternode from browser:
+Check your B2N Masternode from a browser:
 http://YOUR.B2N.NODE.IP:19635/feeaddress
 http://YOUR.B2N.NODE.IP:19635/getinfo
 
@@ -116,5 +116,5 @@ You should see something like
 ```
 and
 ```
-{"alt_blocks_count":0,"difficulty":25084820779,"fee_address":"btc2fh8Xw8MCxxbHbUUaMF1j2QCrmGi9XD25XXHmLUkAZpADy5YUvyjexKouni5hstYHJxA9XhgSiGwgKjJdbfuz4pYVZF4CPay","grey_peerlist_size":4999,"height":259154,"incoming_connections_count":0,"last_known_block_index":259153,"min_tx_fee":18066428108,"outgoing_connections_count":8,"readable_tx_fee":"0.018066428108","rpc_connections_count":1,"start_time":1533241937,"status":"OK","top_block_hash":"6aa91e26d5fcbb3661e16c137358762122fb98b2e781c331bcbe302ab726842a","tx_count":324054,"tx_pool_size":0,"version":"1.5.4.801 ()","white_peerlist_size":1000}
+{"alt_blocks_count":18,"difficulty":19434292,"grey_peerlist_size":348,"height":98429,"incoming_connections_count":8,"last_known_block_index":98426,"outgoing_connections_count":7,"status":"OK","tx_count":72019,"tx_pool_size":12,"white_peerlist_size":135}
 ```
