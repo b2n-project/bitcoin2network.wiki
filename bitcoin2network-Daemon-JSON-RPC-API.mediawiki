@@ -25,7 +25,7 @@ Input arguments:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "KRB JSON RPC API",
+ 	"title": "B2N JSON RPC API",
  	"description": "Schema for transfer method in bitcoin2network wallet",
  	"type": "object", 
  	
@@ -44,7 +44,7 @@ Return value schema:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "KRB JSON RPC API",
+ 	"title": "B2N JSON RPC API",
  	"type": "object",
  
  	"properties" : {
@@ -78,7 +78,7 @@ Input arguments:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "KRB JSON RPC API",
+ 	"title": "B2N JSON RPC API",
  	"description": "Schema for transfer method in bitcoin2network wallet",
  	"type": "object", 
  	
@@ -100,7 +100,7 @@ Return value schema:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
-  	"title": "KRB JSON RPC API",
+  	"title": "B2N JSON RPC API",
  	"type": "object",
  
  	"properties" : {
@@ -126,7 +126,7 @@ Input arguments:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "KRB JSON RPC API",
+ 	"title": "B2N JSON RPC API",
  	"description": "Schema for transfer method in bitcoin2network wallet",
  	"type": "object", 
  	
@@ -151,7 +151,7 @@ Return value schema
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "KRB JSON RPC API",
+ 	"title": "B2N JSON RPC API",
  	"type": "object", 
  
  	"properties" : {
@@ -189,7 +189,7 @@ Input arguments:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "KRB JSON RPC API",
+ 	"title": "B2N JSON RPC API",
  	"description": "Schema for transfer method in bitcoin2network wallet",
  	"type": "object", 
  	
@@ -211,7 +211,7 @@ Return value schema:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "KRB JSON RPC API",
+ 	"title": "B2N JSON RPC API",
  	"type": "object",
  
  	"properties" : {
@@ -238,7 +238,7 @@ Input arguments:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "KRB JSON RPC API",
+ 	"title": "B2N JSON RPC API",
  	"description": "Schema for transfer method in bitcoin2network wallet",
  	"type": "object", 
  	
@@ -257,7 +257,7 @@ Return value schema:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "KRB JSON RPC API",
+ 	"title": "B2N JSON RPC API",
  	"type": "object", 
     
  	"properties" : {
@@ -348,7 +348,7 @@ Input arguments:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "KRB JSON RPC API",
+ 	"title": "B2N JSON RPC API",
  	"description": "Schema for transfer method in bitcoin2network wallet",
  	"type": "object", 
  	
@@ -382,7 +382,7 @@ Input arguments:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "KRB JSON RPC API",
+ 	"title": "B2N JSON RPC API",
  	"description": "Schema for transfer method in bitcoin2network wallet",
  	"type": "object", 
  	
@@ -416,7 +416,7 @@ Input arguments:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "KRB JSON RPC API",
+ 	"title": "B2N JSON RPC API",
  	"description": "Schema for transfer method in bitcoin2network wallet",
  	"type": "object", 
  	
@@ -435,7 +435,7 @@ Return value schema:
 ```
  {
  	"$schema": "http://json-schema.org/draft-04/schema#",
- 	"title": "KRB JSON RPC API",
+ 	"title": "B2N JSON RPC API",
  	"type": "object",
  
  	"properties" : {
