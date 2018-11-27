@@ -38,9 +38,6 @@ The remote connection allows you to bind your bitcoin2network RPC Wallet to a re
 Default bitcoin2network daemon port=19636 and RPC port=19635. 
 
 Use the following command to start bitcoin2network RPC Wallet with a remote connection:
- $ ./walletd --container-file=<mycontainer> --container-password=<mypass> --generate-container
-
-test 
 
  $ ./walletd --container-file=<mycontainer> --container-password=<mypass> --daemon-address=<remote_ip> --daemon-port=19636
 
