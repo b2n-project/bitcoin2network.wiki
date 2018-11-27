@@ -23,7 +23,7 @@ Note: if '''mycontainer''' exists bitcoin2network RPC Wallet will show you the n
 
 If the operation was successful you will get a corresponding message with your new bitcoin2network address. At the same time, bitcoin2network RPC Wallet will save your container on the local disk (in the same folder where bitcoin2network RPC Wallet is located) and shut down.
 
- $ ./walletd --container-file=<mycontainer> --container-password=<mypass> --generate-container
+
 == Start bitcoin2network RPC Wallet ==
 
 There are two ways to start bitcoin2network RPC Wallet: 
